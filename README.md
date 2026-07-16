@@ -1,4 +1,4 @@
-# Cherenkov Light Production Model for Cosmic-Ray Nuclei
+# Cherenkov Light Production Model for Cosmic Ray Nuclei
 
 This repository contains a Python implementation of an analytical model for calculating visible Cherenkov light produced by energetic cosmic-ray nuclei traversing a simplified human eye model.
 
